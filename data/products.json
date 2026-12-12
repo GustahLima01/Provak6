@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Suporte para notebook",
+    "description": "Suporte ajustável de alumínio",
+    "categoryId": 1,
+    "price": 149.9,
+    "stock": 25
+  },
+  {
+    "name": "Fone sem fio",
+    "description": "Fone recarregável com microfone",
+    "categoryId": 2,
+    "price": 289.5,
+    "stock": 40
+  },
+  {
+    "name": "Organizador de mesa",
+    "description": "Organizador de madeira com três divisórias",
+    "categoryId": 3,
+    "price": 79.9,
+    "stock": 15
+  },
+  {
+    "name": "Luminária de mesa",
+    "description": "Luminária LED com ajuste de intensidade",
+    "categoryId": 4,
+    "price": 119,
+    "stock": 0
+  }
+]
